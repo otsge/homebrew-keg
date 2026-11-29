@@ -46,8 +46,9 @@ cask "rustdesk@nightly" do
           next if match.blank?
 
           updated = asset["updated_at"]
+          nightly_version = DateTime.parse(updated).strftime("%Q")
 
-          "#{match[1]},#{DateTime.parse(updated).strftime("%Q")}"
+          "#{match[1]},#{nightly_version}"
         end
       end.flatten
     end
