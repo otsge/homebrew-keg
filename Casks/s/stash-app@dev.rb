@@ -1,5 +1,5 @@
 cask "stash-app@dev" do
-  version "0.32.0-30-g79212c402"
+  version "0.32.0-32-g122909381"
   sha256 :no_check
 
   url "https://github.com/stashapp/stash/releases/download/latest_develop/Stash.app.zip"
@@ -21,7 +21,7 @@ cask "stash-app@dev" do
   end
 
   conflicts_with cask: "stash-app"
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Stash.app"
 
