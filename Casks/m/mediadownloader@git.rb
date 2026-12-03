@@ -1,5 +1,5 @@
 cask "mediadownloader@git" do
-  version "5.6.8.202612022117"
+  version "5.6.8.202612030537"
   sha256 :no_check
 
   url "https://github.com/mhogomchungu/media-downloader-git/releases/download/0.0.0/MediaDownloaderQt6.arm64.git.dmg"
@@ -19,7 +19,7 @@ cask "mediadownloader@git" do
   end
 
   conflicts_with cask: "mediadownloader"
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "MediaDownloader.app"
 
