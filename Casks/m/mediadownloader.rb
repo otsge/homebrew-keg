@@ -1,6 +1,6 @@
 cask "mediadownloader" do
-  version "5.6.8"
-  sha256 "ec69ace0baa6c6282db18231aa1d311f4785564b104f7b5377c7010999f32ee0"
+  version "5.6.9"
+  sha256 "d646867c65f5ea4bcc07eb1e34f198f240146adaec15a67ed0ce6c7cc261ccdd"
 
   url "https://github.com/mhogomchungu/media-downloader/releases/download/#{version}/MediaDownloaderQt6-arm64-#{version}.dmg"
   name "Media Downloader"
@@ -8,7 +8,7 @@ cask "mediadownloader" do
   homepage "https://github.com/mhogomchungu/media-downloader"
 
   conflicts_with cask: "mediadownloader@git"
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "MediaDownloader.app"
 
