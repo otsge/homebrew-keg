@@ -1,5 +1,5 @@
 cask "mediadownloader@git" do
-  version "5.6.8.202612100847"
+  version "5.6.9.202612110946"
   sha256 :no_check
 
   url "https://github.com/mhogomchungu/media-downloader-git/releases/download/0.0.0/MediaDownloaderQt6.arm64.git.dmg"
