@@ -1,5 +1,5 @@
 cask "stash-app@dev" do
-  version "0.32.1-42-gc77238038"
+  version "0.32.1-45-g217997336"
   sha256 :no_check
 
   url "https://github.com/stashapp/stash/releases/download/latest_develop/Stash.app.zip"
