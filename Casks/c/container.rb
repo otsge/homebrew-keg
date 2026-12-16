@@ -1,6 +1,6 @@
 cask "container" do
-  version "1.7.1"
-  sha256 "b6739caf3d47ca53a78f1a7edf32521420a75c7941838c3cefa75f30b80f5a97"
+  version "1.8.0"
+  sha256 "bfa054108ad09e93d338d5a1c3e78eb36b7520893e38650aad47ffefa984fe45"
 
   url "https://github.com/apple/container/releases/download/#{version}/container-#{version}-installer-signed.pkg"
   name "container"
