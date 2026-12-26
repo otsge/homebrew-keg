@@ -1,6 +1,6 @@
 cask "scorpi" do
-  version "1.0.6"
-  sha256 "4b1a962d144fa3e3d4f9dc31091299f465866f435a0b8c13380fc5988f844ee7"
+  version "1.2.1"
+  sha256 "11eaf385f27c29d1905f716e6a4538e8d0a55d64dd3ce8f6846f12f3f822613a"
 
   url "https://github.com/macos-fuse-t/scorpi/releases/download/#{version}/scorpi-macos-installer-#{version}.pkg"
   name "Scorpi"
