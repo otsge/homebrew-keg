@@ -2,11 +2,11 @@ cask "rustdesk@nightly" do
   arch arm: "aarch64", intel: "x86_64"
   url_end = on_system_conditional macos: ".dmg", linux: ".AppImage"
 
-  version "1.5.5,1798678763000"
-  sha256 arm:          "2511c7293ff681ed22e59a1afe17b173529ad7b03cca9476da6cd02c8b559e5c",
-         intel:        "3d299c410ffbbd254040fd33857a498fd048bb5d6cca40456ab51dcfb74e457c",
-         arm64_linux:  "db0044c9a022ac95d580c13bbeeccd5439caaabc12867778b205c3ce95f719f9",
-         x86_64_linux: "04aadbdd66661ce5f44e1929af5d39d09b23d811bdb3705144027889e6485bb0"
+  version "1.5.5,1798765527000"
+  sha256 arm:          "f57de8979d9831245ed30d7213fb0bbd7536d70a3c64f32a530a44d4447863ae",
+         intel:        "a4e01f8aa9ad2269c7b918ddd27094aa04d1da2441eea6b025b879e74e9636b7",
+         arm64_linux:  "87e70e434b77258ff50aaddc55ab97cb3d773a78cd000169ce07419222ffdac6",
+         x86_64_linux: "6e235872da9180286ea539d761425469c4212b40995cbcbbc66c89d882ccab61"
 
   on_macos do
     depends_on macos: :monterey
